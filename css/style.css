@@ -86,3 +86,42 @@
 .hero-btn:hover {
     background-color: white;
 }
+/* Welcome Section */
+.welcome-section {
+    padding: 70px 20px;
+    background-color: #f4f8fc;
+    text-align: center;
+}
+
+.welcome-content {
+    max-width: 850px;
+    margin: auto;
+}
+
+.welcome-content h2 {
+    color: #061B3A;
+    font-size: 34px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.welcome-content p {
+    color: #555;
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.welcome-btn {
+    display: inline-block;
+    background-color: #061B3A;
+    color: white;
+    padding: 13px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.welcome-btn:hover {
+    background-color: #FFC107;
+    color: #061B3A;
+}
