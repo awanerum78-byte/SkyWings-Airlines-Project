@@ -346,3 +346,20 @@
     max-width: 800px;
     margin: auto;
 }
+.contact-section {
+    padding: 60px 20px;
+    background-color: white;
+    text-align: center;
+}
+
+.contact-section h2 {
+    color: #061B3A;
+    font-size: 34px;
+    margin-bottom: 20px;
+}
+
+.contact-section p {
+    color: #555;
+    font-size: 17px;
+    line-height: 1.8;
+}
