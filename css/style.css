@@ -5,7 +5,6 @@
     box-sizing: border-box;
 }
 
-/* Navbar Styling */
 .navbar {
     background-color: #061B3A;
     display: flex;
@@ -14,31 +13,23 @@
     padding: 20px 60px;
 }
 
-/* Logo Styling */
 .logo {
     color: white;
     font-size: 25px;
     font-weight: bold;
 }
 
-/* Navigation Links */
 .nav-links {
     display: flex;
     list-style: none;
     gap: 30px;
 }
 
-/* Link Styling */
 .nav-links a {
     color: white;
     text-decoration: none;
     font-size: 16px;
     font-weight: 500;
-}
-
-/* Hover Effect */
-.nav-links a:hover {
-    color: #FFC107;
 }
 /* Hero Section */
 .hero {
@@ -278,4 +269,40 @@
     border-top: 1px solid #526078;
     margin-top: 35px;
     padding-top: 20px;
+}
+.hero {
+    height: 550px;
+    background-image:
+        linear-gradient(rgba(0, 20, 50, 0.45), rgba(0, 20, 50, 0.45)),
+        url("../images/home.jpeg"); 
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding: 60px;
+}
+
+.hero-content {
+    max-width: 650px;
+    color: white;
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+.hero-btn {
+    display: inline-block;
+    background-color: #FFC107;
+    color: #061B3A;
+    padding: 14px 28px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
 }
