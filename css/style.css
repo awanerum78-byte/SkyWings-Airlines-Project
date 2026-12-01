@@ -40,3 +40,49 @@
 .nav-links a:hover {
     color: #FFC107;
 }
+/* Hero Section */
+.hero {
+    height: 550px;
+    background-image:
+        linear-gradient(rgba(0, 20, 50, 0.45),
+        rgba(0, 20, 50, 0.45)),
+        url("../images/home.jpg");
+
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding: 60px;
+}
+
+/* Hero Content */
+.hero-content {
+    max-width: 650px;
+    color: white;
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+/* Hero Button */
+.hero-btn {
+    display: inline-block;
+    background-color: #FFC107;
+    color: #061B3A;
+    padding: 14px 28px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.hero-btn:hover {
+    background-color: white;
+}
