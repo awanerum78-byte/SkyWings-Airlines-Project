@@ -327,3 +327,22 @@
     text-decoration: none;
     font-weight: bold;
 }
+.about-section {
+    padding: 60px 20px;
+    background-color: #f4f8fc;
+    text-align: center;
+}
+
+.about-section h2 {
+    color: #061B3A;
+    font-size: 34px;
+    margin-bottom: 20px;
+}
+
+.about-section p {
+    color: #555;
+    font-size: 17px;
+    line-height: 1.8;
+    max-width: 800px;
+    margin: auto;
+}
