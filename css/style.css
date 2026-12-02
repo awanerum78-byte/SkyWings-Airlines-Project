@@ -532,3 +532,67 @@ body {
     width: auto !important;
     margin: 0;
 }
+.flight-finder-section {
+    min-height: 300px;
+    padding: 80px 20px;
+    background-color: #061B3A;
+    text-align: center;
+}
+
+.flight-finder-heading h1 {
+    color: #FFC107;
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.flight-finder-heading p {
+    color: white;
+    font-size: 18px;
+    line-height: 1.6;
+}
+.flight-search-box {
+    max-width: 1000px;
+    margin: 40px auto 0;
+    padding: 35px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+.flight-search-box h2 {
+    color: #061B3A;
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+.flight-search-form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.flight-search-form input,
+.flight-search-form select {
+    flex: 1 1 200px;
+    padding: 14px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.flight-search-form button {
+    flex: 1 1 200px;
+    padding: 14px;
+    background-color: #061B3A;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.flight-search-form button:hover {
+    background-color: #FFC107;
+    color: #061B3A;
+}
