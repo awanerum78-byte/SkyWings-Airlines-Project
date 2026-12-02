@@ -596,3 +596,51 @@ body {
     background-color: #FFC107;
     color: #061B3A;
 }
+.why-choose-section {
+    padding: 70px 20px;
+    background-color: #f4f8fc;
+    text-align: center;
+}
+
+.why-choose-section h2 {
+    color: #061B3A;
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+.why-intro {
+    color: #666;
+    margin-bottom: 40px;
+    font-size: 17px;
+}
+
+.features-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.feature-card {
+    width: 280px;
+    padding: 30px 20px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-8px);
+}
+
+.feature-card h3 {
+    color: #061B3A;
+    margin-bottom: 15px;
+    font-size: 21px;
+}
+
+.feature-card p {
+    color: #666;
+    line-height: 1.6;
+}
