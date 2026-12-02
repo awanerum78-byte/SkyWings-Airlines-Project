@@ -374,12 +374,14 @@ body {
     width: 400px;
     margin: 100px auto;
     padding: 40px;
-    background-color: rgba(255, 255, 255, 0.9);
+    background: rgba(255, 255, 255, 0.18);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.4);
     text-align: center;
-    border-radius: 12px;
-    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+    border-radius: 18px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
 }
-
 .login-container h1 {
     color: #061B3A;
     font-size: 30px;
@@ -435,4 +437,51 @@ body {
 .login-links a:hover {
     color: #d99b00;
     text-decoration: underline;
+}
+.remember-me {
+    text-align: left;
+    margin-bottom: 20px;
+    color: #555;
+    font-size: 14px;
+}
+
+.remember-me input {
+    width: auto;
+    margin-right: 7px;
+    accent-color: #061B3A;
+}
+.signup-text {
+    margin-top: 20px;
+    color: #555;
+    font-size: 14px;
+}
+
+.signup-text a {
+    color: #061B3A;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.signup-text a:hover {
+    color: #d99b00;
+    text-decoration: underline;
+}
+.login-container h1,
+.login-container p,
+.remember-me,
+.login-links a,
+.signup-text {
+    color: white;
+}
+
+.login-form input {
+    background: rgba(255, 255, 255, 0.9);
+}
+.login-container {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.login-container:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
 }
