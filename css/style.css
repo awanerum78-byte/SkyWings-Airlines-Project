@@ -227,9 +227,23 @@
 }
 /* Footer Section */
 .footer {
-    background-color: #061B3A;
+    background-image:
+        linear-gradient(rgba(3, 16, 40, 0.72), rgba(3, 16, 40, 0.72)),
+        url("../images/skywings-bg.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
     color: white;
-    padding: 50px 30px 15px;
+    padding: 60px 30px 40px;
+    min-height: 400px;
+}
+.footer h3 {
+    color: #FFC107;
+}
+
+.footer p,
+.footer a {
+    color: white;
 }
 
 .footer-container {
@@ -249,7 +263,7 @@
 }
 
 .footer-box p {
-    color: #dddddd;
+    color: #faf7f7;
     line-height: 1.7;
 }
 
@@ -363,7 +377,7 @@
     font-size: 17px;
     line-height: 1.8;
 }
-body {
+.login-page {
     background-image: url("../images/login-bg..jpeg");
     background-size: cover;
     background-position: center;
@@ -535,7 +549,10 @@ body {
 .flight-finder-section {
     min-height: 300px;
     padding: 80px 20px;
-    background-color: #061B3A;
+   background-image: linear-gradient(rgba(6, 27, 58, 0.55), rgba(6, 27, 58, 0.55)), url("../images/flight-bg.jpg");
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
     text-align: center;
 }
 
@@ -554,7 +571,10 @@ body {
     max-width: 1000px;
     margin: 40px auto 0;
     padding: 35px;
-    background-color: white;
+    background: rgba(255, 255, 255, 0.05);
+backdrop-filter: none;
+-webkit-backdrop-filter: none;
+border: 1px solid rgba(255, 255, 255, 0.5);
     border-radius: 15px;
     box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
 }
@@ -597,8 +617,12 @@ body {
     color: #061B3A;
 }
 .why-choose-section {
-    padding: 70px 20px;
-    background-color: #f4f8fc;
+    min-height: 600px;
+    padding: 80px 20px;
+    background-image: linear-gradient(rgba(6, 27, 58, 0.35), rgba(6, 27, 58, 0.35)), url("../images/why-choose-bg.jpeg.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
     text-align: center;
 }
 
@@ -643,4 +667,87 @@ body {
 .feature-card p {
     color: #666;
     line-height: 1.6;
+}
+.travel-tips-section {
+    min-height: 750px;
+    padding: 80px 20px;
+    background-image: url("../images/Travel-tips-bg.jpeg");
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: #061B3A;
+    text-align: center;
+}
+.travel-tips-section h2 {
+    color: #FFC107;
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+.tips-intro {
+    color: white;
+    font-size: 17px;
+    margin-bottom: 40px;
+}
+
+.tips-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.tip-card {
+    width: 280px;
+    padding: 30px 20px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    transition: 0.3s;
+}
+
+.tip-card:hover {
+    transform: translateY(-8px);
+}
+
+.tip-card h3 {
+    color: #061B3A;
+    margin-bottom: 15px;
+    font-size: 21px;
+}
+
+.tip-card p {
+    color: #666;
+    line-height: 1.6;
+}
+.tip-card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+.footer {
+    background-color: #061B3A;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+.footer h2 {
+    color: #FFC107;
+    margin-bottom: 12px;
+}
+
+.footer p {
+    margin: 10px 0;
+    font-size: 15px;
+}
+.feature-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    display: block;
 }
