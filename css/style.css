@@ -499,35 +499,6 @@
     transform: translateY(-5px);
     box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
 }
-@media (max-width: 600px) {
-    .login-container {
-        width: 90%;
-        margin: 60px auto;
-        padding: 25px 20px;
-
-        body {
-    min-height: 100vh;
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    background-attachment: fixed;
-}
-    }
-
-    .login-container h1 {
-        font-size: 26px;
-    }
-
-    .login-form input,
-    .login-form button {
-        width: 100%;
-    }
-
-    .login-links {
-        gap: 15px;
-        flex-wrap: wrap;
-    }
-}
 .remember-me {
     text-align: left;
     display: flex;
@@ -751,3 +722,337 @@ border: 1px solid rgba(255, 255, 255, 0.5);
     margin-bottom: 15px;
     display: block;
 }
+
+
+/* ================================
+   RESPONSIVE DESIGN
+   ================================ */
+
+/* Prevent unwanted horizontal scrolling */
+html,
+body {
+    width: 100%;
+    max-width: 100%;
+}
+
+img {
+    max-width: 100%;
+}
+
+/* Tablets and smaller laptops */
+@media (max-width: 900px) {
+    .navbar {
+        padding: 18px 25px;
+        gap: 18px;
+    }
+
+    .nav-links {
+        gap: 18px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        padding: 45px 35px;
+    }
+
+    .hero-content {
+        max-width: 600px;
+    }
+
+    .footer-container {
+        justify-content: center;
+    }
+}
+
+/* Mobile phones */
+@media (max-width: 600px) {
+    html,
+    body {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: hidden;
+    }
+
+    /* Navigation */
+    .navbar {
+        width: 100%;
+        padding: 18px 12px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 14px;
+    }
+
+    .logo {
+        width: 100%;
+        margin: 0;
+        text-align: center;
+        font-size: 23px;
+    }
+
+    .nav-links {
+        width: 100%;
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 10px 18px;
+        padding: 0;
+        margin: 0;
+    }
+
+    .nav-links li {
+        list-style: none;
+    }
+
+    .nav-links a {
+        display: inline-block;
+        font-size: 15px;
+        padding: 4px 0;
+    }
+
+    /* Home page hero */
+    .hero {
+        width: 100%;
+        min-height: 560px;
+        height: auto;
+        padding: 55px 22px;
+        background-size: cover;
+        background-position: center;
+    }
+
+    .hero-content {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .hero-content h1 {
+        font-size: clamp(30px, 9vw, 40px);
+        line-height: 1.15;
+        overflow-wrap: break-word;
+        margin-bottom: 18px;
+    }
+
+    .hero-content p {
+        font-size: 17px;
+        line-height: 1.5;
+        margin-bottom: 24px;
+    }
+
+    .hero-btn,
+    .welcome-btn {
+        max-width: 100%;
+        padding: 12px 20px;
+        font-size: 16px;
+        text-align: center;
+    }
+
+    /* General sections */
+    .welcome-section,
+    .services-section,
+    .destinations-section,
+    .about-section,
+    .contact-section,
+    .why-choose-section,
+    .travel-tips-section {
+        width: 100%;
+        padding: 48px 16px;
+    }
+
+    .welcome-content h2,
+    .services-section h2,
+    .destinations-section h2,
+    .about-section h2,
+    .contact-section h2,
+    .why-choose-section h2,
+    .travel-tips-section h2 {
+        font-size: 27px;
+        line-height: 1.25;
+    }
+
+    .welcome-content p,
+    .about-section p,
+    .contact-section p,
+    .services-intro,
+    .destination-intro,
+    .why-intro,
+    .tips-intro {
+        font-size: 16px;
+        line-height: 1.65;
+    }
+
+    /* Cards and images */
+    .services-container,
+    .destination-container,
+    .features-container,
+    .tips-container {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 18px;
+    }
+
+    .service-card,
+    .destination-card,
+    .feature-card,
+    .tip-card {
+        width: 100%;
+        max-width: 360px;
+    }
+
+    .destination-card img,
+    .feature-card img,
+    .tip-card img {
+        width: 100%;
+        max-width: 100%;
+        height: 180px;
+        object-fit: cover;
+    }
+
+    /* Login page */
+    .login-page {
+        width: 100%;
+        min-height: 100vh;
+        padding: 20px 0;
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-attachment: scroll;
+    }
+
+    .login-container {
+        width: calc(100% - 32px);
+        max-width: 400px;
+        margin: 35px auto;
+        padding: 25px 18px;
+    }
+
+    .login-container h1 {
+        font-size: 26px;
+    }
+
+    .login-form input,
+    .login-form button {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .login-links {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px 20px;
+    }
+
+    /* Flight finder page */
+    .flight-finder-section {
+        width: 100%;
+        min-height: auto;
+        padding: 48px 15px;
+        background-size: cover;
+        background-position: center;
+    }
+
+    .flight-finder-heading h1 {
+        font-size: 30px;
+        line-height: 1.2;
+    }
+
+    .flight-finder-heading p {
+        font-size: 16px;
+    }
+
+    .flight-search-box {
+        width: 100%;
+        margin: 28px auto 0;
+        padding: 22px 15px;
+    }
+
+    .flight-search-box h2 {
+        font-size: 23px;
+    }
+
+    .flight-search-form {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .flight-search-form input,
+    .flight-search-form select,
+    .flight-search-form button {
+        width: 100%;
+        min-width: 0;
+        flex: 1 1 auto;
+        font-size: 15px;
+    }
+
+    .why-choose-section {
+        background-size: cover;
+        background-position: center;
+    }
+
+    .travel-tips-section {
+        min-height: auto;
+        background-size: cover;
+        background-position: center;
+    }
+
+    /* Footer */
+    .footer {
+        width: 100%;
+        padding: 38px 18px 25px;
+        min-height: auto;
+        background-size: cover;
+        background-position: center;
+    }
+
+    .footer-container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+        text-align: center;
+    }
+
+    .footer-box {
+        width: 100%;
+        max-width: 320px;
+    }
+
+    .footer-bottom {
+        margin-top: 25px;
+        overflow-wrap: anywhere;
+    }
+}
+
+/* Very narrow phones */
+@media (max-width: 360px) {
+    .logo {
+        font-size: 21px;
+    }
+
+    .nav-links {
+        gap: 8px 13px;
+    }
+
+    .nav-links a {
+        font-size: 14px;
+    }
+
+    .hero {
+        padding: 42px 16px;
+    }
+
+    .hero-content h1 {
+        font-size: 29px;
+    }
+
+    .login-container {
+        padding: 22px 14px;
+    }
+}
+
